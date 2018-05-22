@@ -24,6 +24,20 @@ Let's have a closer look how to configure both Google, GitHub and LinkedIn step-
 
 ## GitHub
 
+1. Surf to [https://github.com/settings/applications/new](https://github.com/settings/applications/new)
+
+2. Provide the application details as shown below
+
+![](https://github.com/devoxx/oauthCFPsetup/blob/master/images/GitHubOAuthApp.jpeg)
+
+NOTE:  The authorization callback URL is using HTTP 
+
+3. Click on "Register application" 
+
+4. Provide the extra info and copy the provide client ID and secret as shown below
+
+![](https://github.com/devoxx/oauthCFPsetup/blob/master/images/GitHubKeys.jpeg)
+
 ## LinkedIn 
 
 1. Surf to [https://www.linkedin.com/secure/developer](https://www.linkedin.com/secure/developer)
