@@ -12,17 +12,15 @@ Let's have a closer look how to configure both Google, GitHub and LinkedIn step-
 
 ![](https://github.com/devoxx/oauthCFPsetup/blob/master/images/GoogleOAuthClientIDSelection.jpeg)
 
-3. Now select "Web application"
-
-4. Enter a name and the authorised URL's as shown below
+3. Now select "Web application" and provide a name and the authorised URL's as shown below
 
 ![](https://github.com/devoxx/oauthCFPsetup/blob/master/images/GoogleOAuthClientIDinfo.jpeg)
 
-5. The authorised redirect should be using HTTP (not HTTPS) 
+4. The authorised redirect should be using HTTP (not HTTPS) 
 
-6. Click on the blue "Create" button, this will show you a popup window with the client ID and secret.
+5. Click on the blue "Create" button, this will show you a popup window with the client ID and secret.
 
-7. Copy the client ID and Secret into the CFP OAuth form.
+6. Copy the client ID and Secret into the CFP OAuth form.
 
 ## GitHub
 
