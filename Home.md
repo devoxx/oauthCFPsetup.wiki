@@ -34,7 +34,7 @@ NOTE:  The authorization callback URL is using HTTP
 
 3. Click on "Register application" 
 
-4. Provide the extra info and copy the provide client ID and secret as shown below in red
+4. Provide the extra info and copy the client ID and secret as shown below in red.
 
 ![](https://github.com/devoxx/oauthCFPsetup/blob/master/images/GitHubKeys.jpeg)
 
