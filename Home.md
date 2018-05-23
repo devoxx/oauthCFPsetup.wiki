@@ -6,7 +6,7 @@ Let's have a closer look how to configure both Google, GitHub and LinkedIn step-
 
 ## Google
 
-1. Surf to [https://console.developers.google.com/apis/credentials] (https://console.developers.google.com/apis/credentials)
+1. Surf to https://console.developers.google.com/apis/credentials
 
 2. Click on the blue "Create credentials" button and select "OAuth Client ID" as shown below
 
